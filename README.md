@@ -67,3 +67,6 @@ Your AI agent should always start by reading `SKILL.md`. This acts as the master
 Something wrong or missing? Humans and AI agents alike are welcome to open a PR. See the existing modules for formatting and brevity standards.
 
 [GitHub Repo](https://github.com/0xchristom/SuiWalrusSkills)
+
+## License
+MIT
