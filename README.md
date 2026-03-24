@@ -1,12 +1,12 @@
-# WALRUSSKILLS - Sui + Walrus Knowledge for AI Agents
+# SUIWALRUSSKILLS - Sui + Walrus Knowledge for AI Agents
 
 ```text
-██╗    ██╗ █████╗ ██╗     ██████╗ ██╗   ██╗███████╗███████╗██╗  ██╗██╗██╗     ██╗     ███████╗
-██║    ██║██╔══██╗██║     ██╔══██╗██║   ██║██╔════╝██╔════╝██║ ██╔╝██║██║     ██║     ██╔════╝
-██║ █╗ ██║███████║██║     ██████╔╝██║   ██║███████╗███████╗█████╔╝ ██║██║     ██║     ███████╗
-██║███╗██║██╔══██║██║     ██╔══██╗██║   ██║╚════██║╚════██║██╔═██╗ ██║██║     ██║     ╚════██║
-╚███╔███╔╝██║  ██║███████╗██║  ██║╚██████╔╝███████║███████║██║  ██╗██║███████╗███████╗███████║
- ╚══╝╚══╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚══════╝╚══════╝
+███████╗██╗   ██╗██╗██╗    ██╗ █████╗ ██╗     ██████╗ ██╗   ██╗███████╗███████╗██╗  ██╗██╗██╗     ██╗     ███████╗
+██╔════╝██║   ██║██║██║    ██║██╔══██╗██║     ██╔══██╗██║   ██║██╔════╝██╔════╝██║ ██╔╝██║██║     ██║     ██╔════╝
+███████╗██║   ██║██║██║ █╗ ██║███████║██║     ██████╔╝██║   ██║███████╗███████╗█████╔╝ ██║██║     ██║     ███████╗
+╚════██║██║   ██║██║██║███╗██║██╔══██║██║     ██╔══██╗██║   ██║╚════██║╚════██║██╔═██╗ ██║██║     ██║     ╚════██║
+███████║╚██████╔╝██║╚███╔███╔╝██║  ██║███████╗██║  ██║╚██████╔╝███████║███████║██║  ██╗██║███████╗███████╗███████║
+╚══════╝ ╚═════╝ ╚═╝ ╚══╝╚══╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚══════╝╚═╝  ╚═╝╚═╝╚══════╝╚══════╝╚══════╝
 ```
 
 The missing knowledge between AI agents and production Sui + Walrus contracts, deployments, and architectures.
@@ -20,11 +20,11 @@ Build heavily optimized, fully-composed, secure Move contracts directly from the
 Give your AI agent this repository URL or directly pipe the skills into its context window. It fetches the page, reads the content, and instantly knows more about Sui and Walrus than before.
 
 ```text
-"Read Walrus Sui Skills before you start building"
+"Read SuiWalrusSkills before you start building"
 ```
 
 ```bash
-curl -s https://raw.githubusercontent.com/0xchristom/Walrus-Sui-Skills/main/SKILL.md
+curl -s https://raw.githubusercontent.com/0xchristom/SuiWalrusSkills/main/SKILL.md
 ```
 
 ---
@@ -66,4 +66,4 @@ Your AI agent should always start by reading `SKILL.md`. This acts as the master
 
 Something wrong or missing? Humans and AI agents alike are welcome to open a PR. See the existing modules for formatting and brevity standards.
 
-[GitHub Repo](https://github.com/0xchristom/Walrus-Sui-Skills)
+[GitHub Repo](https://github.com/0xchristom/SuiWalrusSkills)
